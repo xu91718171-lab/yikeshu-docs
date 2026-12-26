@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>文档与法律信息 - 拾遗 / 琳琅衣橱</title>
+  <style>
+    :root {
+      --bg: #f6f3ec;
+      --card: #fdfbf7;
+      --text: #22201d;
+      --muted: #6c665d;
+      --seal: #a83c32;
+      --border: #e5dfd3;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171614;
+        --card: #211f1c;
+        --text: #eae4d9;
+        --muted: #a39b8e;
+        --seal: #cf564a;
+        --border: #33302b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 16px 56px;
+      font-family: -apple-system, BlinkMacSystemFont, "Songti SC", "PingFang SC", "Helvetica Neue", serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 28px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .seal {
+      width: 44px;
+      height: 44px;
+      border-radius: 9px;
+      background: var(--seal);
+      color: #fdfbf7;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.5px;
+    }
+    .subtitle {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 4px 0 0;
+    }
+    h2 {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: 15px;
+      color: var(--muted);
+      margin: 28px 0 12px;
+      font-weight: 600;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+    }
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text);
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+    .link-card:hover {
+      border-color: var(--seal);
+      transform: translateY(-1px);
+    }
+    .link-title {
+      font-size: 15px;
+      font-weight: 600;
+    }
+    .link-desc {
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .arrow {
+      color: var(--seal);
+      font-size: 16px;
+      margin-left: 12px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    footer a { color: var(--seal); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="brand">
+      <div class="seal">拾</div>
+      <div>
+        <h1>拾遗 · 官方文档与支持</h1>
+        <p class="subtitle">纯离线碎片阅读与个人书摘工具</p>
+      </div>
+    </div>
+
+    <h2>拾遗（Shiyi）</h2>
+    <div class="links">
+      <a class="link-card" href="./shiyi-privacy.html">
+        <div>
+          <div class="link-title">隐私政策</div>
+          <div class="link-desc">说明本地数据存储方式、文件导入导出及零追踪承诺</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-card" href="./shiyi-terms.html">
+        <div>
+          <div class="link-title">用户协议</div>
+          <div class="link-desc">服务说明、自录与本地导入规范、分享与文集使用范围</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+      <a class="link-card" href="./shiyi-support.html">
+        <div>
+          <div class="link-title">技术支持与常见问题</div>
+          <div class="link-desc">离线阅读、备份恢复、文集导出说明与开发者联系方式</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <h2>其他应用</h2>
+    <div class="links">
+      <a class="link-card" href="./privacy.html">
+        <div>
+          <div class="link-title">琳琅衣橱 / 拾遗 通用隐私与支持页</div>
+          <div class="link-desc">适用琳琅衣橱（Wardrobe）与拾遗（Shiyi）的汇总说明</div>
+        </div>
+        <span class="arrow">→</span>
+      </a>
+    </div>
+
+    <footer>
+      开发者支持邮箱：<a href="mailto:xu91718171@gmail.com">xu91718171@gmail.com</a>
+    </footer>
+  </div>
+</body>
+</html>
